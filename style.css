@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body
+{
+    width: 100%;
+    height: 100%;
+}
+
+
+main{
+
+    width: 100%;
+    min-height: 100vh;
+}
+
+section{
+    width: 90%;
+    height: 100vh;
+   
+    margin-left: 6px;
+
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    width: 94%;
+    height: 10vh;
+   
+    margin: 30px;
+}
+
+nav #a-tag{
+    display: flex;
+    gap: 28px;
+}
+
+#basic{
+    width: 30%;
+    height: 30vh;
+    position: absolute;
+    top: 30%;
+     left: 6%;
+     display: flex;
+     flex-direction: column;
+     align-items: first baseline;
+     gap: 20px;
+
+}
+
